@@ -18,6 +18,7 @@ schadeWildsoorten <- list("Grof wild" = c("wild zwijn", "edelhert", "ree"),
                       "Overig" = c("houtduif", "vos", "wolf", "verwilderde kat"))
 ```
 [L30-L34](https://github.com/inbo/reporting-rshiny-grofwildjacht/blob/e110f55d76eeada202423c3f6d95110cf6a0633c/reporting-grofwild/inst/ui/global.R#L30-L34)
+
 4. Add or remove species from their respective lists
 5. Commit these changes to a new branch and start a pull request. 
    - select @sanderdevisscher and/or @jimcasaer as reviewers
