@@ -1,2 +1,2 @@
 # HOW TO
-## change schade specieslist
+## [change schade specieslist](https://github.com/inbo/reporting-rshiny-grofwildjacht/wiki/change-schade-specieslist)
