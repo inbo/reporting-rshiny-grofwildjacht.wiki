@@ -34,7 +34,8 @@ It does occur that titles and/or descriptions for visualisations need to be chan
 4. Click `Save to CSV` 
 
 ## After (some or all) changes, in **github desktop**
-1. commit the changes referencing the issue you created
+1. commit changes to `reporting-grofwild/inst/extdata/uiText.csv`
+   - referencing the issue you created
 2. push these changes
 
 ## After all changes, in **github online**
