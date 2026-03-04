@@ -30,7 +30,7 @@ It does occur that titles and/or descriptions for visualisations need to be chan
 > ### NOTE: Only relevant for category or subcategory plotfunctions
 3. Implement the changes related to the selected plotFunction. 
 > ### NOTE: changing the plotFunction without saving will reset the changes
-> ### NOTE: info about special syntax (calculated values, maxDate highlights, hovers, ...) can be found here (todo: add url to wiki)
+> ### NOTE: info about special syntax (calculated values, maxDate highlights, hovers, ...) can be found [here](https://github.com/inbo/reporting-rshiny-grofwildjacht/wiki/uiText-Special-Syntax)
 4. Click `Save to CSV` 
 
 ## After (some or all) changes, in **github desktop**
