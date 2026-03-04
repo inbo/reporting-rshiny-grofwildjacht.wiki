@@ -29,13 +29,24 @@ A textbox at the top of a subcategory page that can be filled with relevant info
 ## How to add a new custom maxDate highlight
 In `uiText_editor`-app:
 1. Write the name of the new plotFunction in `New plotFunction name`
-   - use the "species_subcategory_maxDateHighlight" naming structure
-2. Click Add New plotFunction
+   - use the "%species%_%subcategory%_maxDateHighlight" naming structure
+2. Click `Add New plotFunction`
 3. fill the `public` Description with the custom maxDate highlight
  
 # Hover text
-## 
+To give extra explanation for some terms a hover can be added to any description.
 
+## Create a new hover text
+In `uiText_editor`-app:
+1. Write the name of the new plotFunction in `New plotFunction name`
+   - use the "hover_%term to explain%" naming structure
+2. Click `Add New plotFunction`
+3. fill the `public` Description with the explanation
 
+## Use a hover text
+In `uiText_editor`-app:
+1. Lookup the `plotFunction` containing the term to explain.
+2. Replace the %term to explain% with: 
+   > \<span class='tooltip-wrapper'>%term to explain%\<span class='tooltip-box'>{{{hover_%term to explain%}}}\</span>\</span>"
 
   
