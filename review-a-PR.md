@@ -22,3 +22,18 @@
 
 5. Repeat steps 1–4 until all breaking and most notable issues are fixed.
 6. Approve the PR.
+7. Merge the PR.
+8. Wait for the [deployment_uat](https://github.com/inbo/reporting-rshiny-grofwildjacht/actions/workflows/deployment_uat.yml) github action to complete
+9. Open [faunabeheer-uat.inbo.be](https://faunabeheer-uat.inbo.be/) and check whether the proposed changes came through
+10. Open [wbe-uat.inbo.be](https://wbe-uat.inbo.be/) and check whether the proposed changes came through
+
+***
+ ### if a breaking or multiple notable issues are detected (and listed as issues) postpone the next steps until these are fixed => repeat 1 - 10
+
+***
+
+11. create a release
+12. wait for the [deployment_prod](https://github.com/inbo/reporting-rshiny-grofwildjacht/actions/workflows/deployment_prod.yml) github action to complete
+13. Open [faunabeheer.inbo.be](https://faunabeheer.inbo.be/) and check whether the proposed changes came through
+14. Open [wbe.inbo.be](https://wbe.inbo.be/) and check whether the proposed changes came through
+
